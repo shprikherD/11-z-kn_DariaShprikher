@@ -18,9 +18,9 @@ S=a*b
 
 4.Algorithm
 
-1.Enter the length og side a.
+1.Enter the length of side a.
 
-2.Enter the length og side b.
+2.Enter the length of side b.
 
 3.Calculate the perimeter by adding both sides and multiplying the result by two.
 
