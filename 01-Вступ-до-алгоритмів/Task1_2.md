@@ -8,13 +8,13 @@ Constraints:r>0
 
 C - the circumference of a circle
 
-A - the area of a disk
+S - the area of a disk
 
 3. Model 
 
 C=2*pi*r
 
-A=pi*r**2
+S=pi*r**2
 
 4. Algorithm
 
@@ -30,7 +30,7 @@ End the algorithm.
 
 5. Tests 
 
-|Test|Input r|Expected C|Expected A|
+|Test|Input r|Expected C|Expected S|
 |---|---|---|---|
 |1|3|18.8496|28.2743|
 |2|5|31.4159|78.5398|
