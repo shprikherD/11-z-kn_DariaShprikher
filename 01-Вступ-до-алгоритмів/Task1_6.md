@@ -1,6 +1,7 @@
 1. Given
 
 (x1;y1) - coordinates of point A
+
 (x2;y2) - coordinates of point B
 
 2. Find
@@ -14,9 +15,13 @@ d=sqrt((x2-x1)^2+(y2-y1)^2)
 4. Algorithm
 
 Enter x1, y1 - coordinates of point A.
+
 Enter x2, y2 - coordinates of point B.
+
 Calculate the distance between the two points using the square roof of the sum of the squares of the differences between their coordinates.
+
 Display the calculated distance rounded to 2 decimal places.
+
 End the algorithm.
 
 5. Test
