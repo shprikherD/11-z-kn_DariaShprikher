@@ -23,7 +23,7 @@ END
 ```
 ## Trace
 
-|Step|a|Condision|Resalt|Output|
+|Step|a|Condision|Result|Output|
 |---|---|---|---|---|
 |0|-7|-|-|-|
 |1|-7|a>0|no|-|
