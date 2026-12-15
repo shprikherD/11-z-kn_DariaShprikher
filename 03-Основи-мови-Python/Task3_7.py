@@ -1,5 +1,4 @@
-# Read a deposit amount and the annual rate (%) and print the amount after 3 years with compound interest. (1000 10)
-
+# Read a deposit amount and the annual rate (%) and print the amount after 3 years with compound interest.
 
 p, r = map(float, input("Enter deposit and annual rate: ").split())
 

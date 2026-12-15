@@ -1,5 +1,4 @@
-# Read an integer (a number of seconds) and print it in the format hours:minutes:seconds. (3725s) 
-
+# Read an integer (a number of seconds) and print it in the format hours:minutes:seconds.
 
 n = int(input("Enter seconds: "))
 

@@ -1,5 +1,4 @@
-# Read a three-digit number and print its digits separately, as well as the sum of the digits (use // and %).(473)
-
+# Read a three-digit number and print its digits separately, as well as the sum of the digits (use // and %).
 
 n = int(input("Enter a three-digit number: "))
 

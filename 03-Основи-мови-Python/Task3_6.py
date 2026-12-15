@@ -1,4 +1,4 @@
-# Read the two legs of a right triangle and print the hypotenuse, the perimeter, and the area. (3 4)
+# Read the two legs of a right triangle and print the hypotenuse, the perimeter, and the area.
 
 import math
 

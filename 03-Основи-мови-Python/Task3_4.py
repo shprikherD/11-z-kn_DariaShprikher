@@ -1,4 +1,4 @@
-# Read the radius of a circle and print the circumference and the area of the disk. (2.5)
+# Read the radius of a circle and print the circumference and the area of the disk. 
 
 import math
 

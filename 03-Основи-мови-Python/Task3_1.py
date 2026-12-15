@@ -1,5 +1,4 @@
-# Read two integers and print their sum, difference, product, quotient, integer quotient, and remainder.(17,5)
-
+# Read two integers and print their sum, difference, product, quotient, integer quotient, and remainder.
 
 a = int(input("Enter a: "))
 b = int(input("Enter b: "))

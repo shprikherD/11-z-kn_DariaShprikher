@@ -1,4 +1,4 @@
-# Read the coordinates of two points and print the distance between them (use math.hypot). (0 0 3 4)
+# Read the coordinates of two points and print the distance between them (use math.hypot).
 
 import math
 
