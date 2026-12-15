@@ -1,38 +1,34 @@
-1. Given
+# Task1_3 - Compute the volume and total surface area of a rectangular cuboid from its three dimensions.
+
+### Given
 
 a,b,c - sides of a rectangular cuboid.
 
 Constraints: a>0, b>0, c>0.
 
-2. Find
+### Find
 
 V - volume of rectangular cuboid
 
 S - total surface area of rectangular cuboid
 
-3. Model 
+### Model 
 
 V=a*b*c
 
 S=2*(a*b+a*c+b*c)
 
-4. Algorithm
+### Algorithm
 
-Enter the length of side a.
+1. Input a.
+2. Input b.
+3. Input c.
+4. Compute V ← a * b * c.
+5. Compute S ← 2 * (a * b + a * c + b * c).
+6. Output V, S.
+7. End.
 
-Enter the length of side b.
-
-Enter the length of side c.
-
-Calculate the volume of rectangular cuboid by multiplying the sides.
-
-Calculate the total surface area of a rectangular cuboid by multiplying the sum of the areas of its three unique faces by two.
-
-Display the calculated volume and area.
-
-End the algorithm.
-
-5. Tests
+### Tests
 
 |Test|Input a|Input b|Input c|Expected V|Expected S|
 |---|---|---|---|---|---|

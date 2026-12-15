@@ -1,32 +1,29 @@
-1. Given
+# Task1_4 - Compute the arithmetic mean of three real numbers.
+
+### Given
 
 a, b, c - real numbers.
 
 Constraints: a,b,c - any positive, negative real numbers or zero.
 
-2. Find
+### Find
 
 M -  the arithmetic mean of three real numbers.
 
-3. Model
+### Model
 
 M=(a+b+c)/3
 
-4. Algorithm
+### Algorithm
 
-Enter the number a.
+1. Input a.
+2. Input b.
+3. Input c.
+4. Compute M ← (a + b + c) / 3.
+5. Output M.
+6. End.
 
-Enter the number b.
-
-Enter the number c.
-
-Calculate the arithmetic mean by dividing the sum of the three numbers by three.
-
-Display the calculated arithmetic mean.
-
-End the algorithm.
-
-5. Test
+### Test
 
 |Test|Input a|Input b|Inpun c|Expected M|
 |---|---|---|---|---|

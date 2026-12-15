@@ -1,28 +1,27 @@
-1. Given
+# Task1_5 - Convert a temperature from degrees Celsius to degrees Fahrenheit.
+
+### Given
 
 c - temperature in degrees Celsius.
 
 Constraints: c>=-273.15
 
-2. Find
+### Find
 
 f - temperature in degrees Fahrenheit.
 
-3. Model 
+### Model 
 
 f=c*1.8+32
 
-4. Algorithm
+### Algorithm
 
-Enter the temperature in degrees Celsius.
+1. Input c.
+2. Compute f ← c * 1.8 + 32.
+3. Output f.
+4. End.
 
-Calculate the temperature in degrees Fahrenheit by multiplying the Celsius temperature by 1.8 and adding 32.
-
-Display the calculated temperature in degrees Fahrenheit.
-
-End the algorithm.
-
-5. Test
+### Test
 
 |Test|Input c|Expected f|
 |---|---|---|

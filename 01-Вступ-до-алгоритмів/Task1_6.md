@@ -1,30 +1,30 @@
-1. Given
+# Task1_6 - Compute the distance between two points on a plane from their coordinates.
+
+### Given
 
 (x1;y1) - coordinates of point A
 
 (x2;y2) - coordinates of point B
 
-2. Find
+### Find
 
 d - distance between points A and B
 
-3. Model
+### Model
 
 d=sqrt((x2-x1)^2+(y2-y1)^2)
 
-4. Algorithm
+### Algorithm
 
-Enter x1, y1 - coordinates of point A.
+1. Input x1, y1.
+2. Input x2, y2.
+3. Compute dx ← x2 - x1.
+4. Compute dy ← y2 - y1.
+5. Compute d ← √(dx² + dy²).
+6. Output d.
+7. End.
 
-Enter x2, y2 - coordinates of point B.
-
-Calculate the distance between the two points using the square roof of the sum of the squares of the differences between their coordinates.
-
-Display the calculated distance rounded to 2 decimal places.
-
-End the algorithm.
-
-5. Test
+### Test
 
 |Test|Input x1|Input y1|Input x2|Input y2|Expected d|
 |---|---|---|---|---|---|

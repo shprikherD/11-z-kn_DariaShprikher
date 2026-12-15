@@ -1,36 +1,33 @@
-1. Given
+# Task1_1 - Compute the perimeter and area of a rectangle from its two sides.
+
+### Given
 
 a,b - sides of a rectangle (real numbers).
 
 Constraints: a>0, b>0.
 
-2. Find
+### Find
 
 P - perimeter of the rectangle.
 
 S - area of the rectangle.
 
-3. Model
+### Model
 
 P=2*(a+b)
 
 S=a*b
 
-4. Algorithm
+### Algorithm
 
-1.Enter the length of side a.
+1. Input a.
+2. Input b.
+3. Compute P ← 2 * (a + b).
+4. Compute S ← a * b.
+5. Output P, S.
+6. End.
 
-2.Enter the length of side b.
-
-3.Calculate the perimeter by adding both sides and multiplying the result by two.
-
-4.Calculate the area by multiplying side a by side b.
-
-5.Display the calculated perimeter and area.
-
-6.End the algorithm.
-
-5. Tests
+### Tests
 
 |Test|Input a|Input b|Expected P|Expected S|
 |---|---|---|---|---|

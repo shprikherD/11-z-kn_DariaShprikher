@@ -1,32 +1,30 @@
-1. Given
+# Task1_8 - Compute the amount of a deposit after one year with simple interest: the initial amount and the annual rate in percent are given.
 
-P - initial deposit ammount.
+### Given
+
+P - initial deposit amount.
 
 r - annual rate (%).
 
 t - time (1 year).
 
-2. Find 
+### Find 
 
 A - total deposit amount after one year.
 
-3. Model
+### Model
 
 A=P*(1+r/100)
 
-4. Algorithm
+### Algorithm
 
-Enter the initial deposit amount.
+1. Input P.
+2. Input r.
+3. Compute A ← P*(1+r / 100).
+4. Output A.
+5. End.
 
-Enter the annual interest rate (%).
-
-Calculate the total deposit amount by multiplying the initial amount by sum of time (1) and the interest rate divided by 100. 
-
-Display the results.
-
-End the algorithm.
-
-5. Test
+### Test
 
 |Test|Input P|Input r|Expected A|
 |---|---|---|---|

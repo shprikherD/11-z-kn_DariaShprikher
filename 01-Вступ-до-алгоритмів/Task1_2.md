@@ -1,34 +1,32 @@
-1. Given
+# Task1_2 -Compute the circumference of a circle and the area of a disk from the radius.
+
+### Given
 
 r - radius of a circle
 
 Constraints:r>0
 
-2. Find
+### Find
 
 C - the circumference of a circle
 
 S - the area of a disk
 
-3. Model 
+### Model 
 
 C=2*pi*r
 
 S=pi*r**2
 
-4. Algorithm
+### Algorithm
 
-Enter the length of a radius.
+1. Input r.
+2. Compute C ← 2 * pi * r.
+3. Compute S ← pi * r².
+4. Output C, S.
+5. End.
 
-Calculate the circumference of a circle by multiplying the radius by pi by two.
-
-Calculate the area of a disk by multiplying pi by the radius squared.
-
-Display the calculated circumference and area rounded to 4 decimal places.
-
-End the algorithm.
-
-5. Tests 
+### Tests 
 
 |Test|Input r|Expected C|Expected S|
 |---|---|---|---|

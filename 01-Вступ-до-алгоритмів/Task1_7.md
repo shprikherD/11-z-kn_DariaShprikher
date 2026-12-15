@@ -1,4 +1,6 @@
-1. Given
+# Task1_7 - Compute the distance a car travels in time t at speed v, and the fuel consumption if q liters are used per 100 km.
+
+### Given
 
 t - travel time (hours).
 
@@ -8,35 +10,29 @@ q - fuel consumption per 100 km (liters).
 
 Constraints: t>0, v>0, q>0.
 
-2. Find
+### Find
 
 s - distance travelled (km).
 
 Q - total fuel consumed (liters).
 
-3. Model
+### Model
 
 s=t*v
 
 Q=(s*q)/100
 
-4. Algorithm
+### Algorithm
 
-Enter the car speed.
+1. Input t.
+2. Input v.
+3. Input q.
+4. Compute s ← v * t.
+5. Compute Q ← d * q / 100.
+6. Output s, Q.
+7. End.
 
-Enter the travel time.
-
-Enter the fuel consumption per 100 km.
-
-Calculate the distance travelled by multiplying the speed by the time.
-
-Calculate the total fuel consumed by multiplying the distance by fuel consumption per 100 km and dividing by 100.
-
-Display the results.
-
-End the algorithm.
-
-5. Test 
+### Test 
 
 |Test|Input t|Input v|Input q|Expected s|Expected Q|
 |---|---|---|---|---|---|
